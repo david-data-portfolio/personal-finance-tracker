@@ -12,6 +12,7 @@ It was created to practice organizing and analyzing financial data in a format s
 - PivotTables for summarizing income and expenses
 - XLOOKUP for categorizing transactions
 - UNIQUE function to pull distinct categories
+- Text function to extract the months
 - Debit vs credit classification
 - Building a basic interactive dashboard in Excel
 
@@ -25,19 +26,20 @@ This project uses a generated dataset that simulates bank transaction data.
 
 ## Dashboard Preview
 
-![dashboard](dashboard-tracker.png)
-
----
-
-## Category 
-
-![categories](income-expense-category.png)
+![dashboard](dashboard.png)
 
 ---
 
 ## Sample Data
 
 ![bank data](bank-statement.png)
+
+
+---
+
+## Category 
+
+![categories](category.png)
 
 ---
 
