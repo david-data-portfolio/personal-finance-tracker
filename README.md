@@ -29,7 +29,7 @@ This project uses a generated dataset that simulates bank transaction data.
 
 ---
 
-## Category Mapping
+## Category 
 
 ![categories](income-expense-category.png)
 
@@ -37,7 +37,7 @@ This project uses a generated dataset that simulates bank transaction data.
 
 ## Sample Data
 
-![bank Data](bank-statement.png)
+![bank data](bank-statement.png)
 
 ---
 
